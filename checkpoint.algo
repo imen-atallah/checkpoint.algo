@@ -1,0 +1,34 @@
+ALGORITHM checkpoint
+VAR
+    ch : string
+    L, W, V, n : integer
+BEGIN
+    L:= 0
+    W:= 0
+    V:= 0
+    
+    write("Enter a sentence: ")
+    read(ch)
+    
+    repeat 
+        if (ch[L] = " ") then
+            W:= W + 1
+            
+        end_if
+        
+        if (ch[L] = 'a' or ch[L] = 'e' or ch[L] = 'i' or ch[L] = 'o' or ch[L] = 'u'
+            or ch[L] = 'A' or ch[L] = 'E' or ch[L] = 'I' or ch[L] = 'O' or ch[L] = 'U') then
+            V:= V + 1
+        end_if
+        
+        L:= L + 1
+        
+    until (ch[L] = '.')
+
+     L:= L + 1  
+     W:= W + 1
+    
+    write("length = ", L)
+    write("words = ", W)
+    write("vowels = ", V)
+END 
